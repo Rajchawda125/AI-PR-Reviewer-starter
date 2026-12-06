@@ -40,3 +40,4 @@ React dashboard calls FastAPI directly for manual review and displays the result
 - Do not execute submitted code.
 - Add GitHub webhook HMAC verification before public deployment.
 - Add GitHub App least-privilege permissions before enabling PR write operations.
+Testing AI PR Reviewer GitHub integration.
