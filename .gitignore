@@ -16,3 +16,14 @@ build/
 Thumbs.db
 .vscode/
 *.log
+
+# Secrets and credentials
+*.pem
+*.key
+secrets/
+credentials.json
+
+# IDE and temporary files
+.idea/
+*.swp
+*.tmp
